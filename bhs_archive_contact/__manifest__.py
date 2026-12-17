@@ -3,7 +3,7 @@
 
 {
     'name': 'Auto Contact Archiver',
-    'version': '19.0.1.0',
+    'version': '20.0.1.0.0',
     'author': 'Bac Ha Software',
     'category': 'Extra Tools',
     'sequence': -10,
