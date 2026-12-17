@@ -30,7 +30,7 @@ class Partner(models.Model):
         for partner in self:
             # Archive childs partner when archive parent
             if vals.get('active') is False:
-                self.child_ids.active = False
+                partner.child_ids.active = False
             # Unarchive childs partner when unarchive parent
             elif vals.get('active') is True:
                 childs = self.env['res.partner'].search([('parent_id', '=', partner.id), ('active', '=', False)])
@@ -43,15 +43,9 @@ class ApplicantGetRefuseReason(models.TransientModel):
     _inherit = 'applicant.get.refuse.reason'
 
     def action_refuse_reason_apply(self):
+        partners = self.sudo().applicant_ids.mapped('partner_id')
         res = super(ApplicantGetRefuseReason, self).action_refuse_reason_apply()
-        for refuse in self:
-            refuse = refuse.sudo()
-            applicants = refuse.applicant_ids
-
-            # Archive contact
-            partners = applicants.mapped('partner_id')
-            partners.sudo().write({'active': False})
-
+        partners.sudo().write({'active': False})
         return res
 
 
