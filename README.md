@@ -53,32 +53,25 @@
 🌟 <code>Auto Contact Archiver when completing the process with related records (user, applicant, parent contact).</code>
 
 <div align="left">
-    <div align="center"><code>Refuse applicant</code></div>
+    <div align="center"><code>Contact of an archived user is archived</code></div>
     <a href="https://github.com/BacHaSoftware/archive_contact">
-        <img src="/bhs_archive_contact/static/description/imgs/screen/applicant.png" alt="Setting">
+        <img src="/bhs_archive_contact/static/description/imgs/screen/crop_1.png" alt="Setting">
     </a>
 </div>
 
 <div align="left">
-    <div align="center"><code>Contact of this applicant is archived</code></div>
+    <div align="center"><code>Contact of a refused applicant is archived</code></div>
     <a href="https://github.com/BacHaSoftware/archive_contact">
-        <img src="/bhs_archive_contact/static/description/imgs/screen/contact.png" alt="Setting">
+        <img src="/bhs_archive_contact/static/description/imgs/screen/crop_2.png" alt="Setting">
     </a>
 </div>
 
 🌟 <code>If you archive a company contact, contacts belong to that company will also be archived.</code>
 
 <div align="left">
-    <div align="center"><code>Archive company contact</code></div>
+    <div align="center"><code>Contacts of an archived company are archived too</code></div>
     <a href="https://github.com/BacHaSoftware/archive_contact">
-        <img src="/bhs_archive_contact/static/description/imgs/screen/company.png" alt="Setting">
-    </a>
-</div>
-
-<div align="left">
-    <div align="center"><code>Contacts belong to that company is archived</code></div>
-    <a href="https://github.com/BacHaSoftware/archive_contact">
-        <img src="/bhs_archive_contact/static/description/imgs/screen/contact2.png" alt="Setting">
+        <img src="/bhs_archive_contact/static/description/imgs/screen/crop_3.png" alt="Setting">
     </a>
 </div>
 
